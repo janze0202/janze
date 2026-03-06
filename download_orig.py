@@ -1,0 +1,27 @@
+import urllib.request
+import os
+
+images = {
+    '1920_car.jpg': 'https://upload.wikimedia.org/wikipedia/commons/4/4e/1928_Ford_Model_A_Tudor_Sedan.jpg',
+    '1920_logo.jpg': 'https://upload.wikimedia.org/wikipedia/commons/4/41/Spirit_of_Ecstasy.jpg',
+    '1950_car.jpg': 'https://upload.wikimedia.org/wikipedia/commons/d/da/1936_Chrysler_Airflow_4-door_sedan.jpg',
+    '1950_logo.jpg': 'https://upload.wikimedia.org/wikipedia/commons/5/58/1953_Cadillac_Series_62_hood_ornament.jpg',
+    '1990_car.jpg': 'https://upload.wikimedia.org/wikipedia/commons/c/ca/1999_Ford_Taurus_SE_sedan.jpg',
+    '1990_logo.png': 'https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Volkswagen_logo_2019.svg/1024px-Volkswagen_logo_2019.svg.png',
+    '2020_car.jpg': 'https://upload.wikimedia.org/wikipedia/commons/9/91/VW_ID.3_1st_Max_Pro_Performance_Makena-T%C3%BCrkis_vl.jpg',
+    '2020_logo.png': 'https://upload.wikimedia.org/wikipedia/commons/8/8c/Nissan_logo.png'
+}
+
+out_dir = r'C:\Users\Al Ron\.openclaw\workspace\car_logos_longread\images'
+headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'}
+
+for name, url in images.items():
+    try:
+        print(f"Downloading {name}...")
+        req = urllib.request.Request(url, headers=headers)
+        with urllib.request.urlopen(req) as response:
+            with open(os.path.join(out_dir, name), 'wb') as f:
+                f.write(response.read())
+        print(f"Saved {name}")
+    except Exception as e:
+        print(f"Failed {name}: {e}")

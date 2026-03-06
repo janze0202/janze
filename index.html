@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Эволюция логотипов автомобильных брендов | Илесхан Алмаз</title>
+    <meta name="description"
+        content="Финальная версия веб-лонгрида: как аэродинамика и нормы безопасности изменили пластику автомобильных эмблем.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Unbounded:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress-bar"></span></div>
+    <div class="bg-glow bg-glow-a" aria-hidden="true"></div>
+    <div class="bg-glow bg-glow-b" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="wind-lines" aria-hidden="true"></div>
+
+    <!-- Sticky Navigation -->
+    <nav class="sticky-nav" id="stickyNav" aria-label="Навигация по секциям">
+        <a href="#top">Начало</a>
+        <a href="#verified">Cd-данные</a>
+        <a href="#timeline">Хронология</a>
+        <a href="#simulator">Симулятор</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#sources">Источники</a>
+    </nav>
+
+    <!-- Section Progress Sidebar -->
+    <nav class="section-progress" id="sectionProgress" aria-label="Прогресс секций">
+        <a href="#top" title="Начало"></a>
+        <a href="#verified" title="Cd-данные"></a>
+        <a href="#timeline" title="Хронология"></a>
+        <a href="#simulator" title="Симулятор"></a>
+        <a href="#gallery" title="Галерея"></a>
+        <a href="#sources" title="Источники"></a>
+    </nav>
+
+    <header class="hero" id="top">
+        <div class="hero-media" aria-hidden="true">
+            <img src="images/1_logo_1.jpg" alt="">
+        </div>
+        <div class="hero-vignette" aria-hidden="true"></div>
+        <div class="container hero-content">
+            <p class="hero-kicker reveal">Веб-дизайнерский лонгрид · Дисциплина «Инфографика»</p>
+            <h1 class="reveal">Эволюция логотипов автомобильных брендов</h1>
+            <p class="hero-subtitle reveal">
+                Как аэродинамика машин влияла на пластику эмблем: от выступающих
+                капотных фигур к интегрированным и световым знакам.
+            </p>
+            <div class="hero-actions reveal">
+                <a class="btn-primary" href="#timeline">Смотреть хронологию</a>
+                <a class="btn-secondary" href="#gallery">Галерея примеров</a>
+                <p class="author-badge">Автор: Илесхан Алмаз</p>
+            </div>
+        </div>
+        <p class="scroll-hint" aria-hidden="true">листай вниз</p>
+    </header>
+
+    <main>
+        <section class="section section-intro">
+            <div class="container intro-grid">
+                <div class="intro-left reveal">
+                    <p class="section-label">01 / Исходная гипотеза</p>
+                    <h2>Эмблема менялась не только из-за моды, но и из-за физики потока</h2>
+                </div>
+                <div class="intro-right reveal">
+                    <p>
+                        В раннюю эпоху автомобильный знак был самостоятельным объёмом. По мере роста
+                        скоростей и конкуренции за эффективность любые внешние выступы начали влиять на
+                        сопротивление воздуха, шум и безопасность.
+                    </p>
+                    <p>
+                        В этой версии лонгрида использованы только верифицируемые тезисы: нормативные
+                        документы и официальные материалы брендов. Спорные оценки заменены на
+                        подтверждённые контрольные точки.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-verified" id="verified">
+            <div class="container">
+                <p class="section-label reveal">02 / Верифицированные точки Cd</p>
+                <h2 class="section-title reveal">Контрольные значения из официальных публикаций</h2>
+                <div class="metrics-grid metrics-grid-4">
+                    <article class="metric-card reveal" data-delay="0.02s">
+                        <p class="metric-title">Audi 100 (C3), 1982</p>
+                        <p class="metric-value">Cd <span class="counter" data-target="0.30" data-decimals="2">0</span>
+                        </p>
+                        <p class="metric-note">В Audi отмечен как выдающийся показатель для своего времени.<sup
+                                class="ref">[1]</sup></p>
+                    </article>
+                    <article class="metric-card reveal" data-delay="0.08s">
+                        <p class="metric-title">Mercedes W124, 1984</p>
+                        <p class="metric-value">Cd <span class="counter" data-target="0.29" data-decimals="2">0</span>
+                        </p>
+                        <p class="metric-note">В материале Mercedes указан как первый серийный автомобиль ниже 0.30.<sup
+                                class="ref">[2]</sup></p>
+                    </article>
+                    <article class="metric-card reveal" data-delay="0.14s">
+                        <p class="metric-title">Mercedes CLA, 2013</p>
+                        <p class="metric-value">Cd <span class="counter" data-target="0.22" data-decimals="2">0</span>
+                        </p>
+                        <p class="metric-note">Переход к более «чистым» поверхностям и детальной аэропроработке.<sup
+                                class="ref">[2]</sup></p>
+                    </article>
+                    <article class="metric-card reveal" data-delay="0.2s">
+                        <p class="metric-title">Mercedes EQS, 2021</p>
+                        <p class="metric-value">Cd <span class="counter" data-target="0.20" data-decimals="2">0</span>
+                        </p>
+                        <p class="metric-note">Одна из ключевых аэродинамических референсных точек в EV-эпохе.<sup
+                                class="ref">[2]</sup></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-drivers">
+            <div class="container">
+                <p class="section-label reveal">03 / Что именно толкало изменения</p>
+                <h2 class="section-title reveal">Три драйвера пластики эмблем</h2>
+                <div class="drivers-grid">
+                    <article class="driver-card reveal" data-delay="0.02s">
+                        <h3>Аэродинамическая эффективность</h3>
+                        <p>Снижение Cd на практике даёт выигрыш в расходе энергии и дальности, поэтому выступающие
+                            детали постепенно минимизировались.<sup class="ref">[1][2]</sup></p>
+                    </article>
+                    <article class="driver-card reveal" data-delay="0.08s">
+                        <h3>Нормы по внешним выступам</h3>
+                        <p>Директива 74/483/EEC и UN Regulation No. 26 фиксируют требования к внешним проекциям, чтобы
+                            снижать риск травм для пешеходов.<sup class="ref">[3][4]</sup></p>
+                    </article>
+                    <article class="driver-card reveal" data-delay="0.14s">
+                        <h3>Цифровая айдентика брендов</h3>
+                        <p>Логотипы 2019-2020-х у VW, BMW и Nissan прямо описываются как более плоские, гибкие и
+                            ориентированные на digital-среду.<sup class="ref">[5][6][7]</sup></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-timeline" id="timeline">
+            <div class="container">
+                <p class="section-label reveal">04 / Хронология</p>
+                <h2 class="section-title reveal">Как менялась эмблема вместе с кузовом</h2>
+                <div class="timeline-line" aria-hidden="true"></div>
+
+                <article class="era-card reveal">
+                    <div class="era-head">
+                        <p class="era-index">Эра 01</p>
+                        <h3>1910-1930: эмблема как капотная скульптура</h3>
+                    </div>
+                    <div class="era-layout">
+                        <div class="era-copy">
+                            <p>Эмблема воспринималась как отдельный статусный объект: рельефный, визуально тяжёлый,
+                                ориентированный на декоративность.</p>
+                            <ul>
+                                <li>Объём важнее сопротивления воздуха.</li>
+                                <li>Фокус на символике и материале (металл, хром, скульптурность).</li>
+                                <li>Пластика знака автономна от формы кузова.</li>
+                            </ul>
+                            <button class="btn-secondary info-toggle" type="button">Подробная карточка эпохи</button>
+                            <div class="info-panel" hidden>
+                                <div class="info-panel-inner">
+                                    <button class="info-panel-close" aria-label="Закрыть">×</button>
+                                    <h4 class="info-panel-title">Глубокий контекст 1910-1930 годов</h4>
+                                    <div class="info-panel-content">
+                                        <p>В этот период автомобиль был предметом роскоши. Эмблема работала как
+                                            символический «трофей» бренда: декоративность ценилась значительно выше
+                                            инженерной целесообразности.</p>
+                                        <p>Производители активно соревновались в сложности литья и богатстве применяемых
+                                            металлов. Аэродинамика практически не учитывалась, так как скорости движения
+                                            были невелики, а законов о безопасности пешеходов еще не существовало.
+                                            Капотная фигура (маскот) была полноценной скульптурой.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="era-visual">
+                            <div class="swiper era-slider">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide"><img src="images/img_1920_car.jpg"
+                                            alt="Автомобиль 1920-х с вертикальным радиатором"><span
+                                            class="slide-caption">Классический автомобиль 1920-х с вертикальным
+                                            радиатором и декоративной решёткой</span></div>
+                                    <div class="swiper-slide"><img src="images/img_1920_logo.jpg"
+                                            alt="Рельефная капотная эмблема раннего периода"><span
+                                            class="slide-caption">Рельефная серебряная эмблема — автономный объект на
+                                            капоте</span></div>
+                                    <div class="swiper-slide"><img src="images/era1_car_extra.png"
+                                            alt="Широкий кинематографичный ракурс винтажного авто"><span
+                                            class="slide-caption">Винтажный транспорт 1920-х: высокий вертикальный
+                                            радиатор, не рассчитанный на обтекаемость</span></div>
+                                    <div class="swiper-slide"><img src="images/era1_logo_extra.png"
+                                            alt="Скульптурная эмблема маскот"><span class="slide-caption">Детальная
+                                            макро-съемка серебряного маскота: предмет искусного литья</span></div>
+                                </div>
+                                <div class="slider-controls">
+                                    <button class="swiper-button-prev" type="button"
+                                        aria-label="Предыдущий слайд"></button>
+                                    <div class="swiper-pagination"></div>
+                                    <button class="swiper-button-next" type="button"
+                                        aria-label="Следующий слайд"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="era-card reveal">
+                    <div class="era-head">
+                        <p class="era-index">Эра 02</p>
+                        <h3>1940-1960: streamlining и визуализация скорости</h3>
+                    </div>
+                    <div class="era-layout">
+                        <div class="era-copy">
+                            <p>Форма кузова становится более текучей, и эмблема начинает подчиняться направлению потока,
+                                хотя остаётся объёмной.</p>
+                            <ul>
+                                <li>Геометрия знака вытягивается, появляется «динамический» силуэт.</li>
+                                <li>Снижается визуальная массивность, но рельеф ещё сохраняется.</li>
+                                <li>Дизайн эмблемы уже согласуется с пластикой передка.</li>
+                            </ul>
+                            <button class="btn-secondary info-toggle" type="button">Подробная карточка эпохи</button>
+                            <div class="info-panel" hidden>
+                                <div class="info-panel-inner">
+                                    <button class="info-panel-close" aria-label="Закрыть">×</button>
+                                    <h4 class="info-panel-title">Глубокий контекст 1940-1960 годов</h4>
+                                    <div class="info-panel-content">
+                                        <p>Наступает золотая эра <strong>Streamlining</strong> (обтекаемого дизайна).
+                                            Появляется визуальный компромисс: эмблема всё еще сохраняет массивность и
+                                            характер, но ее форма уже явно учитывает направление набегающего потока
+                                            воздуха.</p>
+                                        <p>Под влиянием авиации и ракетно-космической тематики, декоративные элементы
+                                            вытягиваются, наклоняются назад и приобретают «стремительный» силуэт. Воздух
+                                            становится видимым через форму кузова и деталей.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="era-visual">
+                            <div class="swiper era-slider">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide"><img src="images/img_1950_car.jpg"
+                                            alt="Обтекаемый автомобиль середины XX века"><span
+                                            class="slide-caption">Обтекаемая форма кузова — дизайн подчиняется
+                                            потоку</span></div>
+                                    <div class="swiper-slide"><img src="images/img_1950_logo.jpg"
+                                            alt="Аэродинамичная эмблема середины XX века"><span
+                                            class="slide-caption">Вытянутый силуэт эмблемы, следующий за линиями
+                                            корпуса</span></div>
+                                    <div class="swiper-slide"><img src="images/era2_car_extra.png"
+                                            alt="Каплевидный профиль авто 1950-х"><span
+                                            class="slide-caption">Каплевидный профиль и сияющий хром —Streamline в
+                                            зените</span></div>
+                                    <div class="swiper-slide"><img src="images/era2_logo_extra.png"
+                                            alt="Устремленный вперед самолетный маскот"><span
+                                            class="slide-caption">Влияние авиации: маскот в виде самолета символизирует
+                                            скорость</span></div>
+                                </div>
+                                <div class="slider-controls">
+                                    <button class="swiper-button-prev" type="button"
+                                        aria-label="Предыдущий слайд"></button>
+                                    <div class="swiper-pagination"></div>
+                                    <button class="swiper-button-next" type="button"
+                                        aria-label="Следующий слайд"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="era-card reveal">
+                    <div class="era-head">
+                        <p class="era-index">Эра 03</p>
+                        <h3>1980-2000: регулирование выступов и интеграция знака</h3>
+                    </div>
+                    <div class="era-layout">
+                        <div class="era-copy">
+                            <p>На эмблему начинают одновременно давить аэродинамика и безопасность пешеходов.
+                                Выступающие элементы становятся нежелательными.</p>
+                            <ul>
+                                <li>Нормативы по внешним проекциям усиливают требования к форме.<sup
+                                        class="ref">[3][4]</sup></li>
+                                <li>Эмблема смещается в формат шильдика, ближе к поверхности кузова.</li>
+                                <li>«Объём» чаще имитируется графикой, а не реальным рельефом.</li>
+                            </ul>
+                            <button class="btn-secondary info-toggle" type="button">Подробная карточка эпохи</button>
+                            <div class="info-panel" hidden>
+                                <div class="info-panel-inner">
+                                    <button class="info-panel-close" aria-label="Закрыть">×</button>
+                                    <h4 class="info-panel-title">Глубокий контекст 1980-2000 годов</h4>
+                                    <div class="info-panel-content">
+                                        <p>В эту фазу автомобильный знак становится строго инженерно-подконтрольной
+                                            частью. Нефтяные кризисы заставили бороться за каждый процент экономии
+                                            топлива, а коэффициент лобового сопротивления (Cd) стал важнейшим
+                                            показателем.</p>
+                                        <p>Параллельно вступают в силу жесткие европейские директивы (например,
+                                            74/483/EEC), запрещающие травмоопасные выступающие элементы на кузове. Век
+                                            капотных скульптур завершается: их место занимают плоские шильдики,
+                                            интегрированные в выштамповку капота.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="era-visual">
+                            <div class="swiper era-slider">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide"><img src="images/era3_car_main.png"
+                                            alt="Аэродинамичный автомобиль 1990-х"><span class="slide-caption">Плотные
+                                            поверхности: выступы минимизированы ради Cd</span></div>
+                                    <div class="swiper-slide"><img src="images/img_1990_logo.jpg"
+                                            alt="Шильдик 1990-х на поверхности кузова"><span
+                                            class="slide-caption">Шильдик заменяет скульптуру — ближе к поверхности
+                                            кузова</span></div>
+                                    <div class="swiper-slide"><img src="images/era3_car_extra.png"
+                                            alt="Кузов обтекаемого седана 1990-х"><span class="slide-caption">Борьба за
+                                            аэродинамику: чистые линии, монолитный объем</span></div>
+                                    <div class="swiper-slide"><img src="images/era3_logo_extra.png"
+                                            alt="Плоский металлический шильдик в углублении кузова"><span
+                                            class="slide-caption">Шильдик утоплен в нишу кузова: ноль выступов</span>
+                                    </div>
+                                </div>
+                                <div class="slider-controls">
+                                    <button class="swiper-button-prev" type="button"
+                                        aria-label="Предыдущий слайд"></button>
+                                    <div class="swiper-pagination"></div>
+                                    <button class="swiper-button-next" type="button"
+                                        aria-label="Следующий слайд"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="era-card reveal">
+                    <div class="era-head">
+                        <p class="era-index">Эра 04</p>
+                        <h3>2020-2026: плоская айдентика и световой знак</h3>
+                    </div>
+                    <div class="era-layout">
+                        <div class="era-copy">
+                            <p>В EV-эпохе гладкие поверхности и digital-коммуникации формируют новый тип эмблемы:
+                                минимальный рельеф, высокая световая читаемость.</p>
+                            <ul>
+                                <li>VW: акцент на плоском 2D-логотипе в новой айдентике.<sup class="ref">[5]</sup></li>
+                                <li>BMW: двухмерный знак для коммуникации (без замены физического шильдика на всех
+                                    авто).<sup class="ref">[6]</sup></li>
+                                <li>Nissan: логотип адаптирован к digital и подсветке на EV.<sup class="ref">[7]</sup>
+                                </li>
+                            </ul>
+                            <button class="btn-secondary info-toggle" type="button">Подробная карточка эпохи</button>
+                            <div class="info-panel" hidden>
+                                <div class="info-panel-inner">
+                                    <button class="info-panel-close" aria-label="Закрыть">×</button>
+                                    <h4 class="info-panel-title">Глубокий контекст 2020-2026 годов</h4>
+                                    <div class="info-panel-content">
+                                        <p>Переход на электромобили (EV) радикально меняет фронтальную часть: за
+                                            ненадобностью исчезают массивные решетки радиатора, оставляя гладкие,
+                                            аэродинамически чистые поверхности кузова.</p>
+                                        <p>В этих условиях эмблема превращается в элемент цифрового UX и световой
+                                            айдентики. Бренды переходят к «плоскому» (Flat 2D) дизайну, чтобы логотип
+                                            одинаково хорошо читался в мобильном приложении на смартфоне и в виде
+                                            светящегося LED-контура на бампере автомобиля.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="era-visual">
+                            <div class="swiper era-slider">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide"><img src="images/era4_car_main.png"
+                                            alt="Современный электромобиль с гладким передком"><span
+                                            class="slide-caption">EV-эпоха: гладкая поверхность без выступающих
+                                            деталей</span></div>
+                                    <div class="swiper-slide"><img src="images/img_2020_logo.png"
+                                            alt="Плоская световая эмблема нового поколения"><span
+                                            class="slide-caption">Плоский контур и подсветка — эмблема как элемент
+                                            UX</span></div>
+                                    <div class="swiper-slide"><img src="images/era4_car_extra.png"
+                                            alt="Футуристичный электромобиль 2024 года"><span
+                                            class="slide-caption">Полный отказ от решетки: монолитная архитектура
+                                            EV</span></div>
+                                    <div class="swiper-slide"><img src="images/era4_logo_extra.png"
+                                            alt="Светящийся плоский логотип"><span class="slide-caption">Digital First
+                                            дизайн: 2D-логотип работает как световая подпись в темноте</span></div>
+                                </div>
+                                <div class="slider-controls">
+                                    <button class="swiper-button-prev" type="button"
+                                        aria-label="Предыдущий слайд"></button>
+                                    <div class="swiper-pagination"></div>
+                                    <button class="swiper-button-next" type="button"
+                                        aria-label="Следующий слайд"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-chart">
+            <div class="container">
+                <p class="section-label reveal">05 / Инфографика</p>
+                <h2 class="section-title reveal">Данные подтверждают общий вектор: меньше Cd -> меньше визуального и
+                    физического «выноса» знака</h2>
+                <div class="chart reveal">
+                    <div class="chart-row" style="--cx: 100;">
+                        <p class="chart-era">1982 · Audi 100 (C3)</p>
+                        <div class="chart-bars">
+                            <div class="bar bar-cx"><span>Cd 0.30</span></div>
+                        </div>
+                    </div>
+                    <div class="chart-row" style="--cx: 96;">
+                        <p class="chart-era">1984 · Mercedes W124</p>
+                        <div class="chart-bars">
+                            <div class="bar bar-cx"><span>Cd 0.29</span></div>
+                        </div>
+                    </div>
+                    <div class="chart-row" style="--cx: 73;">
+                        <p class="chart-era">2013 · Mercedes CLA</p>
+                        <div class="chart-bars">
+                            <div class="bar bar-cx"><span>Cd 0.22</span></div>
+                        </div>
+                    </div>
+                    <div class="chart-row" style="--cx: 66;">
+                        <p class="chart-era">2021 · Mercedes EQS</p>
+                        <div class="chart-bars">
+                            <div class="bar bar-cx"><span>Cd 0.20</span></div>
+                        </div>
+                    </div>
+                </div>
+                <p class="chart-disclaimer reveal">Шкала нормирована относительно контрольной точки Cd 0.30; точные
+                    значения указаны в подписях.</p>
+            </div>
+        </section>
+
+        <section class="section section-matrix">
+            <div class="container">
+                <p class="section-label reveal">06 / Матрица эволюции</p>
+                <h2 class="section-title reveal">Инфографика по пластике эмблемы (чем больше шкала, тем сильнее признак)
+                </h2>
+                <div class="matrix reveal">
+                    <div class="matrix-head">
+                        <span>Эпоха</span>
+                        <span>Рельеф / 3D</span>
+                        <span>Интеграция в кузов</span>
+                        <span>Digital-читабельность</span>
+                    </div>
+                    <div class="matrix-row">
+                        <span>1910-1930</span>
+                        <div class="matrix-cell"><i style="--bar-w: 92%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 18%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 8%"></i></div>
+                    </div>
+                    <div class="matrix-row">
+                        <span>1940-1960</span>
+                        <div class="matrix-cell"><i style="--bar-w: 74%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 36%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 16%"></i></div>
+                    </div>
+                    <div class="matrix-row">
+                        <span>1980-2000</span>
+                        <div class="matrix-cell"><i style="--bar-w: 52%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 68%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 42%"></i></div>
+                    </div>
+                    <div class="matrix-row">
+                        <span>2020-2026</span>
+                        <div class="matrix-cell"><i style="--bar-w: 24%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 88%"></i></div>
+                        <div class="matrix-cell"><i style="--bar-w: 96%"></i></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-simulator" id="simulator">
+            <div class="container">
+                <p class="section-label reveal">07 / Интерактив</p>
+                <h2 class="section-title reveal">Мини-симулятор: как выступ эмблемы влияет на «риск потока» (учебная
+                    модель)</h2>
+                <div class="simulator reveal">
+                    <div class="sim-control">
+                        <label for="protrusionRange">Выступ эмблемы над поверхностью: <strong id="protrusionValue">30
+                                мм</strong></label>
+                        <input id="protrusionRange" type="range" min="0" max="80" value="30" step="1">
+                    </div>
+                    <div class="sim-control">
+                        <label for="speedRange">Скорость потока: <strong id="speedValue">80 км/ч</strong></label>
+                        <input id="speedRange" type="range" min="30" max="160" value="80" step="1">
+                    </div>
+                    <div class="sim-output">
+                        <p>Индекс влияния: <span id="impactValue">0</span>/100</p>
+                        <div class="impact-bar" aria-hidden="true"><i id="impactFill"></i></div>
+                        <p id="impactText" class="sim-note">Низкое влияние: форма близка к интегрированной.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section section-gallery" id="gallery">
+            <div class="container">
+                <p class="section-label reveal">08 / Галерея примеров</p>
+                <h2 class="section-title reveal">Больше визуальных кейсов: автомобили, эмблемы, переходные формы</h2>
+                <div class="gallery-filters reveal">
+                    <button class="filter-btn is-active" type="button" data-filter="all">Все</button>
+                    <button class="filter-btn" type="button" data-filter="era1">1910-1930</button>
+                    <button class="filter-btn" type="button" data-filter="era2">1940-1960</button>
+                    <button class="filter-btn" type="button" data-filter="era3">1980-2000</button>
+                    <button class="filter-btn" type="button" data-filter="era4">2020-2026</button>
+                </div>
+                <div class="gallery-grid">
+                    <figure class="gallery-item reveal" data-era="era1"><button class="gallery-open" type="button"><img
+                                src="images/img_1920_car.jpg" alt="Автомобиль 1920-х"></button>
+                        <figcaption>1920-е: вертикальный фронт и декоративный знак</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era1"><button class="gallery-open" type="button"><img
+                                src="images/img_1920_logo.jpg" alt="Рельефный маскот ранней эпохи"></button>
+                        <figcaption>Рельефный маскот как статусный объект</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era2"><button class="gallery-open" type="button"><img
+                                src="images/img_1950_car.jpg" alt="Обтекаемый автомобиль середины века"></button>
+                        <figcaption>Streamlining: текучая форма кузова</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era2"><button class="gallery-open" type="button"><img
+                                src="images/img_1950_logo.jpg" alt="Эмблема с аэродинамичной пластикой"></button>
+                        <figcaption>Эмблема «ложится» по потоку</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era3"><button class="gallery-open" type="button"><img
+                                src="images/era3_car_main.png" alt="Кузов 1990-х"></button>
+                        <figcaption>Плотные поверхности и снижение выступов</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era3"><button class="gallery-open" type="button"><img
+                                src="images/img_1990_logo.jpg" alt="Шильдик эпохи 1990-х"></button>
+                        <figcaption>Шильдик вместо капотной скульптуры</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era4"><button class="gallery-open" type="button"><img
+                                src="images/era4_car_main.png" alt="Современный EV"></button>
+                        <figcaption>Гладкая EV-поверхность фронта</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era4"><button class="gallery-open" type="button"><img
+                                src="images/img_2020_logo.png" alt="Плоская эмблема 2020-х"></button>
+                        <figcaption>Плоский контур и световая айдентика</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era1"><button class="gallery-open" type="button"><img
+                                src="images/era1_car_extra.png" alt="Классический автомобиль"></button>
+                        <figcaption>Винтажный транспорт 1920-х: вертикальный радиатор</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era1"><button class="gallery-open" type="button"><img
+                                src="images/era1_logo_extra.png" alt="Скульптурный маскот"></button>
+                        <figcaption>Детальная скульптура на капоте: 1910-1930</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era2"><button class="gallery-open" type="button"><img
+                                src="images/era2_car_extra.png" alt="Стримлайн автомобиль 1950-х"></button>
+                        <figcaption>Эпоха Streamline (1940-1960), каплевидная форма</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era2"><button class="gallery-open" type="button"><img
+                                src="images/era2_logo_extra.png" alt="Авиационный маскот"></button>
+                        <figcaption>Маскот с крыльями: влияние авиастроения</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era3"><button class="gallery-open" type="button"><img
+                                src="images/era3_car_extra.png" alt="Автомобиль 1990-х"></button>
+                        <figcaption>Чистая аэродинамика седана 1990-х годов</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era3"><button class="gallery-open" type="button"><img
+                                src="images/era3_logo_extra.png" alt="Утопленный шильдик"></button>
+                        <figcaption>Плоский шильдик без выступов (1980-2000)</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era4"><button class="gallery-open" type="button"><img
+                                src="images/era4_car_extra.png" alt="Современный футуристичный EV"></button>
+                        <figcaption>Электромобиль сегодняшнего дня: монолитный фронт</figcaption>
+                    </figure>
+                    <figure class="gallery-item reveal" data-era="era4"><button class="gallery-open" type="button"><img
+                                src="images/era4_logo_extra.png" alt="Светящийся логотип EV"></button>
+                        <figcaption>Светящийся плоский 2D-логотип эпохи EV</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="section section-cases">
+            <div class="container">
+                <p class="section-label reveal">09 / Бренд-кейсы</p>
+                <h2 class="section-title reveal">Новая пластика эмблемы в брендинге 2019-2020-х</h2>
+                <div class="cases-grid">
+                    <article class="case-card reveal">
+                        <h3>Volkswagen</h3>
+                        <p>Официально описывает знак как flat 2D, редуцированный до базовых элементов и удобный для
+                            гибкого применения.<sup class="ref">[5]</sup></p>
+                    </article>
+                    <article class="case-card reveal">
+                        <h3>BMW</h3>
+                        <p>Для коммуникации введён «pared-down and two-dimensional» вариант, оптимизированный под
+                            digital-среду.<sup class="ref">[6]</sup></p>
+                    </article>
+                    <article class="case-card reveal">
+                        <h3>Nissan</h3>
+                        <p>Новый логотип запускается в digital и physical средах, а на EV реализуется как подсвеченный
+                            знак (20 LEDs).<sup class="ref">[7]</sup></p>
+                    </article>
+                    <article class="case-card reveal">
+                        <h3>Инженерный контекст</h3>
+                        <p>На практике бренд-редизайн синхронизирован с аэродинамической логикой гладких поверхностей и
+                            требованиями к внешним выступам.<sup class="ref">[1][2][3][4]</sup></p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-conclusion">
+            <div class="container">
+                <div class="conclusion-box reveal">
+                    <p class="section-label">10 / Вывод</p>
+                    <h2>Аэродинамика и безопасность сделали эмблему частью поверхности, а digital-среда — частью
+                        интерфейса</h2>
+                    <p>
+                        За век эволюции автомобильный знак прошёл путь от самостоятельного рельефного объекта
+                        к интегрированному графическому модулю. Чем сильнее фокус на эффективности и
+                        пользовательском цифровом опыте, тем меньше физический объём эмблемы и тем выше
+                        роль света, контуров и плоскостной графики.
+                    </p>
+                    <div class="signature">
+                        <p>Илесхан Алмаз</p>
+                        <span>2026</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-sources" id="sources">
+            <div class="container reveal">
+                <p class="section-label">Проверка достоверности</p>
+                <h2 class="section-title">Источники и валидация тезисов</h2>
+                <ol class="sources-list">
+                    <li><a href="https://www.audi-mediacenter.com/en/press-releases/a6-sportback-e-tron-the-most-aerodynamic-audi-of-all-time-16125"
+                            target="_blank" rel="noopener noreferrer">Audi MediaCenter (09.10.2024): A6 e-tron,
+                            исторические Cd Audi.</a></li>
+                    <li><a href="https://group.mercedes-benz.com/technology/innovation/development/aerodynamic-surplus-value.html"
+                            target="_blank" rel="noopener noreferrer">Mercedes-Benz Group (19.09.2025): Aerodynamics at
+                            Mercedes-Benz (W124 0.29, CLA 0.22, EQS 0.20).</a></li>
+                    <li><a href="https://eur-lex.europa.eu/eli/dir/1974/483/oj/eng" target="_blank"
+                            rel="noopener noreferrer">Council Directive 74/483/EEC: external projections of motor
+                            vehicles.</a></li>
+                    <li><a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A42010X0831%2801%29"
+                            target="_blank" rel="noopener noreferrer">UNECE Regulation No. 26 Rev.2: external
+                            projections of passenger cars.</a></li>
+                    <li><a href="https://www.volkswagen-newsroom.com/en/images/detail/volkswagen-unveils-new-brand-design-and-logo-30064"
+                            target="_blank" rel="noopener noreferrer">Volkswagen Newsroom (09.09.2019): flat
+                            two-dimensional logo statement.</a></li>
+                    <li><a href="https://www.press.bmwgroup.com/global/article/detail/T0306305EN/introducing-bmws-new-brand-design-for-online-and-offline-communication?language=en"
+                            target="_blank" rel="noopener noreferrer">BMW Group PressClub (04.03.2020): two-dimensional
+                            communication logo.</a></li>
+                    <li><a href="https://www.nissan-global.com/EN/STORIES/RELEASES/redesigned-nissan-logo/"
+                            target="_blank" rel="noopener noreferrer">Nissan Global (15.07.2020): new logo, digital
+                            rollout, illuminated EV badge.</a></li>
+                </ol>
+                <p class="sources-text">
+                    Методика валидации: в контенте оставлены только тезисы, подтверждаемые документами
+                    выше; интерактивный симулятор помечен как учебная визуализация, а не CFD-расчёт.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <div class="lightbox" id="lightbox" hidden>
+        <button class="lightbox-close" type="button" aria-label="Закрыть изображение">×</button>
+        <button class="lightbox-nav lightbox-prev" type="button" aria-label="Предыдущее изображение">‹</button>
+        <button class="lightbox-nav lightbox-next" type="button" aria-label="Следующее изображение">›</button>
+        <div class="lightbox-content">
+            <img class="lightbox-image" src="" alt="">
+            <p class="lightbox-caption"></p>
+            <p class="lightbox-counter"></p>
+        </div>
+    </div>
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Илесхан Алмаз · Учебный проект «Инфографика» · Финальная версия</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
